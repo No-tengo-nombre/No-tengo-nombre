@@ -81,15 +81,11 @@ https://github.com/anuraghazra/github-readme-stats
 ![ROS](https://img.shields.io/badge/ROS-%230A0FF9.svg?style=flat&logo=ros&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=flat&logo=cmake&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat&logo=Docker&logoColor=white)
+![GitHubActions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 <!-- ![stats](https://github-readme-stats.vercel.app/api/top-langs/?username=No-tengo-nombre&layout=compact&text_color=718096&bg_color=ffffff00&hide_title=false&include_all_commits=true&count_private=true&hide_border=true&langs_count=10) -->
 ![stats](https://vercel-instance-host-7hur.vercel.app/api/top-langs/?username=No-tengo-nombre&layout=compact&text_color=718096&bg_color=ffffff00&hide_title=false&include_all_commits=true&count_private=true&hide_border=true&langs_count=10&hide=jupyter%20notebook,tex&include_all_commits=true&exclude_repo=vercel-instance-host,dotfiles)
 
-<!-- ## :desktop_computer: My setup -->
-
-<!-- ![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=flat&logo=neovim&logoColor=white) -->
-<!-- ![Arch](https://img.shields.io/badge/Arch-1793D0.svg?&style=flat&logo=archlinux&logoColor=white) -->
-<!-- ![Kitty](https://img.shields.io/badge/Kitty-000000.svg?&style=flat&logoColor=white&logo=gnometerminal) -->
 
 ## :book: What I'm learning
 
@@ -98,5 +94,6 @@ https://github.com/anuraghazra/github-readme-stats
 ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=flat&logo=go&logoColor=white)
 ![Tensorflow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Zig](https://img.shields.io/badge/Zig-F7A41D?style=flat&logo=zig&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
 
 ---
