@@ -13,7 +13,7 @@ https://github.com/anuraghazra/github-readme-stats
 <!-- https://hdqwalls.com/solar-system-minimalism-wallpaper -->
 <!-- <img align="right" src="img/planets-compact-rot-nobg.png" width="20%"> -->
 
-### I'm an Electrical Engineering Master's student at Universidad de Chile, researcher at CASE, and doing my thesis at AC3E, with a passion for software and hardware
+### I'm an R&D engineer and MSc in Electrical Engineering from Universidad de Chile, with a passion for software and hardware
 
 [![Personal website](https://img.shields.io/badge/Website-000000?style=flat&logo=About.me&logoColor=white)](https://no-tengo-nombre.github.io/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:callendes.molina@gmail.com)
@@ -26,23 +26,14 @@ https://github.com/anuraghazra/github-readme-stats
 - :dog: I love wiener dogs
 - :hammer: I like to create things
 - :drum: I play the drums on my spare time
-- :video_game: I like to play video games (when I have the time)
-- :computer: Low-level software enjoyer
-- :wrench: I cosplay as a sysadmin
 
 ## :telescope: My areas of interest
-- :abacus: Mathematics
-- :star: Physics and astronomy
-- :framed_picture: Signal and image processing
-- :computer: Computer hardware and software
+- :abacus: Statistical signal processing
 - :robot: Machine learning and robotics
-- :zap: Electronics and control systems
-- :video_game: Video game development
-- :art: Graphics programming & Technical art
+- :chart_with_upwards_trend: PHM and condition monitoring
+- :computer: Computer hardware and software
 
 ## :eyes: What I'm up to
-- Working on my Master's thesis, around estimation of model drift in additive noise models
-- Working at CASE, researching electrothermal modeling for lithium-ion batteries
 - [**lion**](https://github.com/prognostics-lab/lion), a lithium-ion battery simulator in C
 - [**otto**](https://github.com/No-tengo-nombre/otto), a GPGPU library for fast computing in C
 - [**terra**](https://github.com/No-tengo-nombre/terra), a graphics engine made in C using the Vulkan API
@@ -55,10 +46,7 @@ https://github.com/anuraghazra/github-readme-stats
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=Arduino&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=flat&logo=gnu-bash&logoColor=white)
 ![Octave](https://img.shields.io/badge/Octave-darkblue?style=flat&logo=octave&logoColor=fcd683)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-%23B125EA.svg?style=flat&logo=kotlin&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=.net&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-%23FA7343.svg?style=flat&logo=swift&logoColor=white)
 ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=flat&logo=r&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
@@ -71,9 +59,8 @@ https://github.com/anuraghazra/github-readme-stats
 ![sklearn](https://img.shields.io/badge/sklearn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=flat&logo=opengl)
 ![Vulkan](https://img.shields.io/badge/Vulkan-a11111?style=flat&logo=vulkan&logoColor=white)
-![OpenCL](https://img.shields.io/badge/OpenCL-%23FFFFFF.svg?style=flat&logo=openai&logoColor=black)
+![OpenCL](https://img.shields.io/badge/OpenCL-%23FFFFFF.svg?style=flat&logo=opengl&logoColor=black)
 ![CUDA](https://img.shields.io/badge/CUDA-000000.svg?style=flat&logo=nVIDIA&logoColor=green)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=flutter&logoColor=white)
 
 ![Neovim](https://img.shields.io/badge/Neovim-%2357A143.svg?&style=flat&logo=neovim&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
